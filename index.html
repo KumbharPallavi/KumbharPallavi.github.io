@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pallavi Kumbhar portfolio</title>
+<meta name="claude:search" content="A one-page developer portfolio for a React and front-end developer. Visitors browse React projects, client websites, a work timeline, skills, certifications and contact links. It has a pink and teal look with an illustrated browser window, code card and page speed gauge. Also called a personal website, developer portfolio or online resume.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;500;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffe3dc,#1c1512);--ink:light-dark(#1a1817,#f6e7e1);--mut:light-dark(#5a4a45,#c9b3aa);--paper:light-dark(#fff8f5,#2a201c);--line:light-dark(#eec5ba,#433530);--shade:light-dark(#efbcae,#120d0b);--teal:light-dark(#0d7680,#4fb8c1);--tsoft:light-dark(#bfe2e1,#173c40);--claret:light-dark(#990f3d,#ff7096);--deep:light-dark(#0d7680,#0b474d);--end:light-dark(#990f3d,#5e0a26)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 "Libre Franklin",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,h3{font-weight:800;line-height:1.05;margin:0}
+h2{font-size:clamp(32px,4.4vw,48px);margin-bottom:12px}
+a{color:inherit}
+a:focus-visible,button:focus-visible{outline:3px solid var(--claret);outline-offset:3px;border-radius:6px}
+.band{padding-block:clamp(36px,5vw,80px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin-inline:auto}
+.lead{color:var(--mut);max-width:62ch;margin:0 0 32px}
+ul{margin:0;padding-left:1.1em}li{margin-bottom:4px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+nav{display:flex;align-items:center;gap:16px 28px;flex-wrap:wrap;padding-top:18px;padding-bottom:0}
+nav b{font-weight:800;font-size:19px;margin-right:auto;text-decoration:none}
+nav .scroll{display:flex;gap:4px;overflow-x:auto}
+nav .scroll a{text-decoration:none;font-weight:600;padding:10px 12px;border-radius:999px;min-height:44px;display:flex;align-items:center}
+nav .scroll a:hover{background:var(--paper)}
+@media(min-width:900px){nav{position:sticky;top:0;z-index:5;background:var(--bg);padding-bottom:10px}}
+</style>
+<nav class="band" aria-label="Sections">
+  <b>Pallavi Kumbhar</b>
+  <div class="scroll">
+    <a href="#projects">Projects</a>
+    <a href="#experience">Experience</a>
+    <a href="#skills">Skills</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<style>
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(24px,4vw,56px);align-items:center;padding-top:clamp(20px,3vw,40px)}
+.hero h1{font-size:clamp(44px,6.6vw,84px);letter-spacing:-.02em}
+.role{font-size:clamp(19px,2vw,23px);font-weight:600;color:var(--teal);margin:14px 0 16px}
+.hero p.intro{margin:0 0 26px;max-width:56ch}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:34px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:999px;font-weight:700;text-decoration:none;border:2px solid var(--ink)}
+.btn.main{background:var(--claret);border-color:var(--claret);color:#fff}
+.btn:hover{transform:translateY(-2px)}.btn{transition:transform .2s}
+.figs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;border-top:2px solid var(--ink);padding-top:18px}
+.figs strong{display:block;font-size:clamp(32px,4vw,46px);font-weight:800;line-height:1}
+.figs span{font-size:14px;color:var(--mut)}
+.art svg{width:100%;height:auto;display:block}
+.gauge{stroke-dasharray:90 100;animation:fill 1.8s .4s cubic-bezier(.2,.8,.2,1) both}
+@keyframes fill{from{stroke-dasharray:60 100}to{stroke-dasharray:90 100}}
+@media(max-width:860px){.hero{grid-template-columns:minmax(0,1fr)}.art{order:-1;max-width:560px}}
+</style>
+<header class="band" style="padding-top:0">
+  <div class="wrap hero">
+    <div>
+      <h1>Pallavi Kumbhar</h1>
+      <p class="role">React JS developer and front-end developer, Pune</p>
+      <p class="intro">I turn Figma designs into fast, responsive React applications, from component architecture and REST API integration to SEO, performance and deployment. I've built websites for HCL Concerts, Qatar Steel, Redington and Manipal Dubai, and delivered a GenAI product platform end to end.</p>
+      <div class="cta">
+        <a class="btn main" href="#projects">See my projects</a>
+        <a class="btn" href="https://github.com/KumbharPallavi">GitHub</a>
+      </div>
+      <div class="figs">
+        <div><strong>7+</strong><span>years in UI development</span></div>
+        <div><strong>3+</strong><span>years building React apps</span></div>
+        <div><strong>8+</strong><span>websites delivered and revamped</span></div>
+      </div>
+    </div>
+    <div class="art" aria-hidden="true">
+      <svg viewBox="0 0 560 460" role="img">
+        <circle cx="330" cy="220" r="205" fill="var(--tsoft)"/>
+        <!-- browser window -->
+        <rect x="70" y="58" width="400" height="290" rx="14" fill="var(--shade)"/>
+        <rect x="60" y="48" width="400" height="290" rx="14" fill="var(--paper)" stroke="var(--ink)" stroke-width="2"/>
+        <path d="M60 62a14 14 0 0 1 14-14h372a14 14 0 0 1 14 14v24H60z" fill="var(--ink)"/>
+        <circle cx="82" cy="67" r="5" fill="#ff7096"/><circle cx="99" cy="67" r="5" fill="#f2c4b8"/><circle cx="116" cy="67" r="5" fill="#4fb8c1"/>
+        <rect x="140" y="58" width="220" height="18" rx="9" fill="var(--mut)" opacity=".55"/>
+        <text x="152" y="71" font-size="11" fill="var(--paper)" font-family="ui-monospace,Menlo,Consolas,monospace">localhost:5173</text>
+        <rect x="82" y="104" width="190" height="16" rx="4" fill="var(--ink)"/>
+        <rect x="82" y="128" width="140" height="8" rx="4" fill="var(--line)"/>
+        <rect x="82" y="142" width="160" height="8" rx="4" fill="var(--line)"/>
+        <rect x="82" y="162" width="78" height="22" rx="11" fill="var(--claret)"/>
+        <rect x="300" y="100" width="140" height="86" rx="8" fill="var(--teal)"/>
+        <path d="M300 186l40-44 30 30 22-22 48 36z" fill="var(--deep)" opacity=".8"/>
+        <circle cx="410" cy="124" r="11" fill="#fff8f5"/>
+        <g>
+          <rect x="82" y="204" width="78" height="112" rx="7" fill="var(--claret)"/>
+          <rect x="172" y="204" width="78" height="112" rx="7" fill="var(--teal)"/>
+          <rect x="262" y="204" width="78" height="112" rx="7" fill="var(--ink)"/>
+          <rect x="352" y="204" width="88" height="112" rx="7" fill="var(--tsoft)" stroke="var(--line)"/>
+          <path d="M92 300h40M182 300h50M272 300h36M362 300h46" stroke="#fff8f5" stroke-width="5" stroke-linecap="round" opacity=".85"/>
+          <path d="M110 250l14 8-14 8z" fill="#fff8f5"/>
+        </g>
+        <!-- code card -->
+        <rect x="288" y="262" width="270" height="150" rx="12" fill="var(--shade)"/>
+        <rect x="280" y="254" width="270" height="150" rx="12" fill="#1a1817"/>
+        <g font-family="ui-monospace,Menlo,Consolas,monospace" font-size="11.5" style="white-space:pre">
+          <text x="298" y="282" fill="#ff7096">function <tspan fill="#9fe3e6">useMovies</tspan><tspan fill="#f6e7e1">(type) {</tspan></text>
+          <text x="298" y="302" fill="#f6e7e1">&#160;&#160;const [list, setList] =</text>
+          <text x="298" y="320" fill="#9fe3e6">&#160;&#160;&#160;&#160;useState<tspan fill="#f6e7e1">([])</tspan></text>
+          <text x="298" y="340" fill="#9fe3e6">&#160;&#160;useEffect<tspan fill="#f6e7e1">(() =&gt; fetchTMDB(type)</tspan></text>
+          <text x="298" y="358" fill="#f6e7e1">&#160;&#160;&#160;&#160;.then(setList), [type])</text>
+          <text x="298" y="378" fill="#ff7096">&#160;&#160;return <tspan fill="#f6e7e1">list</tspan></text>
+          <text x="298" y="396" fill="#f6e7e1">}</text>
+        </g>
+        <!-- page speed gauge -->
+        <circle cx="108" cy="378" r="64" fill="var(--shade)" transform="translate(7 6)"/>
+        <circle cx="108" cy="378" r="64" fill="var(--paper)" stroke="var(--ink)" stroke-width="2"/>
+        <circle cx="108" cy="378" r="48" fill="none" stroke="var(--line)" stroke-width="11"/>
+        <circle class="gauge" cx="108" cy="378" r="48" fill="none" stroke="var(--teal)" stroke-width="11" stroke-linecap="round" pathLength="100" transform="rotate(-90 108 378)"/>
+        <text x="108" y="389" text-anchor="middle" font-size="32" font-weight="800" fill="var(--ink)">90</text>
+        <text x="184" y="430" font-size="14" font-weight="700" fill="var(--ink)">Page speed</text>
+        <text x="184" y="449" font-size="14" fill="var(--mut)">raised from 60</text>
+      </svg>
+    </div>
+  </div>
+</header>
+
+<style>
+.alt{background:var(--paper)}
+.apps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:22px;margin-bottom:56px}
+.app{border:2px solid var(--ink);border-radius:18px;overflow:hidden;display:flex;flex-direction:column;background:var(--bg)}
+.app .pic{height:150px;display:grid;place-items:center}
+.app .pic svg{height:110px;width:auto}
+.app .body{padding:20px 22px 22px;display:flex;flex-direction:column;gap:10px;flex:1}
+.app h3{font-size:26px}
+.app .kind{margin:0;font-weight:600;color:var(--teal)}
+.app ul:not(.chips){flex:1}
+.chips{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:0}
+.chips li{margin:0;font-size:14px;font-weight:600;padding:5px 12px;border-radius:999px;background:var(--paper);border:1px solid var(--line)}
+.app a.go{font-weight:700;color:var(--claret);min-height:44px;display:inline-flex;align-items:center}
+h3.sub{font-size:24px;margin:0 0 18px}
+.sites{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:0 40px;border-top:2px solid var(--ink)}
+.site{padding:20px 0;border-bottom:1px solid var(--line)}
+.site h4{margin:0;font-size:20px;font-weight:800}
+.site .org{margin:2px 0 8px;font-size:14px;font-weight:600;color:var(--teal)}
+.site p{margin:0 0 6px}
+.site a{font-weight:700;color:var(--claret)}
+</style>
+<section id="projects" class="band alt">
+  <div class="wrap">
+    <h2>Projects</h2>
+    <p class="lead">React applications I've built, followed by the client websites and products I've shipped at work.</p>
+
+    <div class="apps">
+      <article class="app">
+        <div class="pic" style="background:var(--ink)">
+          <svg viewBox="0 0 160 110" aria-hidden="true">
+            <rect x="8" y="16" width="44" height="66" rx="5" fill="#ff7096" transform="rotate(-8 30 49)"/>
+            <rect x="58" y="10" width="44" height="66" rx="5" fill="#4fb8c1"/>
+            <rect x="108" y="16" width="44" height="66" rx="5" fill="#f2c4b8" transform="rotate(8 130 49)"/>
+            <path d="M74 34l16 9-16 9z" fill="#1a1817"/>
+            <circle cx="124" cy="96" r="9" fill="none" stroke="#f6e7e1" stroke-width="3"/><path d="M131 103l7 7" stroke="#f6e7e1" stroke-width="3" stroke-linecap="round"/>
+            <path d="M28 96a8 8 0 1 0 8 -10a6 6 0 1 1 -8 10z" fill="#f6e7e1"/>
+          </svg>
+        </div>
+        <div class="body">
+          <h3>CineMate</h3>
+          <p class="kind">Movie discovery app</p>
+          <ul>
+            <li>Top Rated and Popular movie lists pulled from the TMDB REST API.</li>
+            <li>Movie list view with a detail page for each film.</li>
+            <li>Search, plus switchable dark and light modes.</li>
+            <li>Built from reusable components and custom hooks.</li>
+          </ul>
+          <ul class="chips"><li>React</li><li>Custom hooks</li><li>TMDB REST API</li></ul>
+          <a class="go" href="https://github.com/KumbharPallavi">Code on GitHub</a>
+        </div>
+      </article>
+
+      <article class="app">
+        <div class="pic" style="background:var(--claret)">
+          <svg viewBox="0 0 160 110" aria-hidden="true">
+            <path d="M14 20h18l14 52h76l14-38H40" fill="none" stroke="#fff8f5" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+            <rect x="52" y="40" width="22" height="22" rx="3" fill="#4fb8c1"/>
+            <rect x="80" y="34" width="26" height="28" rx="3" fill="#f2c4b8"/>
+            <rect x="110" y="44" width="16" height="18" rx="3" fill="#1a1817"/>
+            <circle cx="56" cy="90" r="9" fill="#fff8f5"/><circle cx="112" cy="90" r="9" fill="#fff8f5"/>
+          </svg>
+        </div>
+        <div class="body">
+          <h3>ReduxShop</h3>
+          <p class="kind">E-commerce application</p>
+          <ul>
+            <li>Search, filter and sort across the catalogue, with product pages.</li>
+            <li>Cart with GST and shipping totals and a validated checkout form.</li>
+            <li>State in Redux Toolkit with createSlice, createAsyncThunk and memoised selectors.</li>
+          </ul>
+          <ul class="chips"><li>React</li><li>Redux Toolkit</li></ul>
+          <a class="go" href="https://github.com/KumbharPallavi">Code on GitHub</a>
+        </div>
+      </article>
+
+      <article class="app">
+        <div class="pic" style="background:var(--teal)">
+          <svg viewBox="0 0 160 110" aria-hidden="true">
+            <rect x="44" y="34" width="72" height="68" rx="8" fill="#fff8f5"/>
+            <path d="M44 50h72" stroke="#eec5ba" stroke-width="3"/>
+            <path d="M62 40V28a18 18 0 0 1 36 0v12" fill="none" stroke="#1a1817" stroke-width="6" stroke-linecap="round"/>
+            <circle cx="62" cy="42" r="4" fill="#1a1817"/><circle cx="98" cy="42" r="4" fill="#1a1817"/>
+            <rect x="60" y="64" width="40" height="8" rx="4" fill="#ff7096"/>
+            <rect x="60" y="78" width="26" height="8" rx="4" fill="#4fb8c1"/>
+          </svg>
+        </div>
+        <div class="body">
+          <h3>EShop</h3>
+          <p class="kind">Responsive e-commerce website</p>
+          <ul>
+            <li>Product search and category filters.</li>
+            <li>Cart that persists in localStorage between visits.</li>
+            <li>State shared with the Context API and hooks.</li>
+          </ul>
+          <ul class="chips"><li>React</li><li>Context API</li><li>Hooks</li></ul>
+          <a class="go" href="https://github.com/KumbharPallavi">Code on GitHub</a>
+        </div>
+      </article>
+    </div>
+
+    <h3 class="sub">Websites and products</h3>
+    <div class="sites">
+      <div class="site">
+        <h4>GenAI-in-a-Box</h4>
+        <p class="org">Agentic AI product platform · PibyThree Consulting</p>
+        <p>A platform delivering pre-configured agentic AI frameworks and generative AI tools for enterprise workflows. I owned the full lifecycle: front-end architecture, UI, backend programming, database design and production release.</p>
+      </div>
+      <div class="site">
+        <h4>pibythree.com</h4>
+        <p class="org">Corporate website · PibyThree Consulting</p>
+        <p>Led development and deployment of the company site for cloud migration, data engineering and agentic AI services, with modern web animations and a responsive, high-performance build on Hostinger.</p>
+        <a href="https://pibythree.com">Visit pibythree.com</a>
+      </div>
+      <div class="site">
+        <h4>HCL Concerts</h4>
+        <p class="org">Event website · Dvio Digital</p>
+        <p>Lead front-end developer. Built an animated UI with GSAP and TweenMax alongside cross-functional teams.</p>
+        <a href="https://hclconcerts.com">Visit hclconcerts.com</a>
+      </div>
+      <div class="site">
+        <h4>Qatar Steel, Redington and Manipal Dubai</h4>
+        <p class="org">Corporate websites · Dvio Digital</p>
+        <p>Responsive, design-accurate websites and pages built from Figma and Adobe XD designs, including Redington's Apple MEA product site.</p>
+      </div>
+      <div class="site">
+        <h4>EqualXS Foundation</h4>
+        <p class="org">Website modernisation · PibyThree Consulting</p>
+        <p>Delivered the modernisation of the foundation's website.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.deep{background:var(--deep);color:#fff}
+.deep .lead{color:#d6eeee}
+.axis,.job{display:grid;grid-template-columns:minmax(0,17em) minmax(0,1fr);gap:6px 32px}
+.axis .ticks{position:relative;height:22px;font-size:13px;color:#d6eeee;border-bottom:1px solid #ffffff55}
+.axis .ticks span{position:absolute;bottom:4px;transform:translateX(-50%)}
+.job{padding:22px 0;border-bottom:1px solid #ffffff33}
+.job h3{font-size:21px}
+.job .co{margin:4px 0 0;font-weight:600;color:#bff0f0}
+.job .dt{margin:2px 0 0;font-size:14px;color:#d6eeee}
+.track{position:relative;height:14px;border-radius:7px;background:#ffffff22;margin:6px 0 14px}
+.track i{position:absolute;top:0;bottom:0;border-radius:7px;background:#ffe3dc}
+.job.now .track i{background:#ff7096}
+.job.brk .track i{background:repeating-linear-gradient(135deg,#ffffff66 0 6px,transparent 6px 12px)}
+.job.brk h3{color:#d6eeee}
+@media(max-width:700px){.axis,.job{grid-template-columns:minmax(0,1fr)}.axis>div:first-child{display:none}}
+</style>
+<section id="experience" class="band deep">
+  <div class="wrap">
+    <h2>Experience</h2>
+    <p class="lead">From responsive device websites in 2015 to React apps and a GenAI product platform today.</p>
+    <div class="axis" aria-hidden="true">
+      <div></div>
+      <div class="ticks"><span style="left:7.14%">2016</span><span style="left:24.29%">2018</span><span style="left:41.43%">2020</span><span style="left:58.57%">2022</span><span style="left:75.71%">2024</span><span style="left:92.86%">2026</span></div>
+    </div>
+
+    <article class="job now">
+      <div><h3>UI Developer Sr Analyst</h3><p class="co">PibyThree Consulting, Pune</p><p class="dt">Nov 2024 – Oct 2026</p></div>
+      <div>
+        <div class="track"><i style="left:82.86%;width:17.14%"></i></div>
+        <ul>
+          <li>Delivered the company's GenAI product platform and websites end to end, from front-end architecture and UI to backend, database and release.</li>
+          <li>Turned Figma designs into pixel-accurate, responsive React components, working with designers on shared files.</li>
+          <li>Audited sites with Google Lighthouse and Screaming Frog and fixed performance and SEO issues.</li>
+          <li>Set up Google Tag Manager to track page views and user activity; deployed and managed sites on Hostinger.</li>
+          <li>Mentored and trained 2 junior UI developers through code reviews and hands-on guidance.</li>
+        </ul>
+      </div>
+    </article>
+
+    <article class="job">
+      <div><h3>Jr PHP Developer (Front-End Focus)</h3><p class="co">Dvio Digital, Pune</p><p class="dt">Dec 2022 – Oct 2024</p></div>
+      <div>
+        <div class="track"><i style="left:66.43%;width:16.43%"></i></div>
+        <ul>
+          <li>Built animated, responsive websites and pages for enterprise and consumer brands from Figma and Adobe XD designs.</li>
+          <li>Optimised landing pages for load speed and SEO, and fixed cross-browser issues on desktop and mobile.</li>
+          <li>Created and tested HTML emailers, landing pages and WordPress blogs for Excitel, Herbea, Jumbo, Sancheti and Shopsy.</li>
+        </ul>
+      </div>
+    </article>
+
+    <article class="job brk">
+      <div><h3>Career break</h3><p class="dt">Nov 2018 – Nov 2022</p></div>
+      <div>
+        <div class="track"><i style="left:31.43%;width:35%"></i></div>
+        <p style="margin:0">Planned break for maternity leave, extended by the COVID-19 pandemic. Returned to full-time development in December 2022.</p>
+      </div>
+    </article>
+
+    <article class="job">
+      <div><h3>Software Developer</h3><p class="co">Mehta Publishing House, Pune</p><p class="dt">Nov 2017 – Oct 2018</p></div>
+      <div>
+        <div class="track"><i style="left:22.86%;width:8.57%"></i></div>
+        <ul><li>Built the catalogue website that organises and showcases the publisher's books, making them easier to browse.</li></ul>
+      </div>
+    </article>
+
+    <article class="job">
+      <div><h3>Web Developer</h3><p class="co">Apex-MediTech, Pune</p><p class="dt">Mar 2015 – Oct 2017</p></div>
+      <div>
+        <div class="track"><i style="left:0;width:22.86%"></i></div>
+        <ul><li>Designed and developed responsive websites for surgical devices that work across browsers and devices.</li></ul>
+      </div>
+    </article>
+  </div>
+</section>
+
+<style>
+.two{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(28px,5vw,72px)}
+@media(max-width:860px){.two{grid-template-columns:minmax(0,1fr)}}
+.grp{padding:16px 0;border-top:1px solid var(--line)}
+.grp h3{font-size:16px;font-weight:700;margin-bottom:10px;color:var(--teal)}
+.grp .chips li{background:var(--paper)}
+.certs{list-style:none;padding:0;margin:0;border-top:2px solid var(--ink)}
+.certs li{display:grid;grid-template-columns:minmax(0,9em) minmax(0,1fr);gap:4px 16px;padding:12px 0;border-bottom:1px solid var(--line);margin:0}
+.certs b{font-weight:800}
+.edu{margin-top:36px}
+.edu p{margin:0 0 6px}
+</style>
+<section id="skills" class="band">
+  <div class="wrap two">
+    <div>
+      <h2>Skills</h2>
+      <div class="grp"><h3>Front-end</h3><ul class="chips"><li>React</li><li>Hooks</li><li>Context API</li><li>Redux Toolkit</li><li>React Redux</li><li>React Router</li><li>TypeScript</li><li>JavaScript (ES6+)</li><li>HTML5</li><li>CSS3</li><li>Tailwind CSS</li><li>Bootstrap 5</li><li>jQuery</li><li>Responsive design</li><li>GSAP and web animations</li></ul></div>
+      <div class="grp"><h3>Back-end and CMS</h3><ul class="chips"><li>PHP</li><li>Python</li><li>MySQL</li><li>Node.js</li><li>WordPress themes</li><li>HTML/CSS email templates</li></ul></div>
+      <div class="grp"><h3>APIs and data</h3><ul class="chips"><li>REST APIs with Fetch and Axios</li><li>Async state handling</li><li>localStorage persistence</li></ul></div>
+      <div class="grp"><h3>Testing, SEO and analytics</h3><ul class="chips"><li>Jest</li><li>Cross-browser testing</li><li>Chrome DevTools</li><li>Google Lighthouse</li><li>Screaming Frog</li><li>Google Tag Manager</li><li>Page speed optimisation</li></ul></div>
+      <div class="grp"><h3>Tools and deployment</h3><ul class="chips"><li>Git and GitHub</li><li>Vite</li><li>npm</li><li>GitHub Pages</li><li>Hostinger</li><li>Figma</li><li>Adobe XD</li><li>Photoshop</li></ul></div>
+    </div>
+    <div>
+      <h2>Certifications</h2>
+      <ul class="certs">
+        <li><b>Google</b><span>Google AI Essentials, Google Prompting Essentials, Google Introduction to AI</span></li>
+        <li><b>Anthropic</b><span>Claude 101, Claude Code in Action, Claude Cowork</span></li>
+        <li><b>NVIDIA</b><span>AI for All: From Basics to GenAI Practice</span></li>
+        <li><b>Databricks</b><span>Generative AI Fundamentals</span></li>
+        <li><b>Semrush</b><span>Off-Page SEO and AI Search Essentials with Semrush</span></li>
+        <li><b>Infosys Springboard</b><span>Basics of Python</span></li>
+        <li><b>freeCodeCamp</b><span>Responsive Web Design</span></li>
+      </ul>
+      <div class="edu">
+        <h3 style="font-size:24px;margin-bottom:12px">Education</h3>
+        <p><b>MCA</b>, Department of Computer Science, Pune University, 2016</p>
+        <p><b>BCS</b>, SP College, Pune, 2011</p>
+        <p style="color:var(--mut);margin-top:14px">Speaks English, Hindi and Marathi</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.end{background:var(--end);color:#fff}
+.end .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;align-items:end}
+.end p{margin:0;color:#ffd9e3;max-width:46ch}
+.links{display:grid;gap:10px}
+.links a{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:center;min-height:52px;padding:10px 0;border-bottom:1px solid #ffffff55;text-decoration:none;font-weight:700;font-size:18px}
+.links a span{font-weight:500;font-size:15px;color:#ffd9e3;overflow-wrap:anywhere}
+.links a:hover span{color:#fff}
+footer{font-size:14px;color:#ffd9e3;margin-top:48px}
+@media(max-width:760px){.end .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="contact" class="band end">
+  <div class="wrap">
+    <div>
+      <h2>Get in touch</h2>
+      <p>Open to React, front-end and UI developer roles in Pune. The quickest way to reach me is email.</p>
+    </div>
+    <div class="links">
+      <a href="mailto:pallaviakumhar@gmail.com">Email <span>pallaviakumhar@gmail.com</span></a>
+      <a href="https://linkedin.com/in/pallavi-kumbhar-56abb5330">LinkedIn <span>linkedin.com/in/pallavi-kumbhar-56abb5330</span></a>
+      <a href="https://github.com/KumbharPallavi">GitHub <span>github.com/KumbharPallavi</span></a>
+    </div>
+  </div>
+  <footer class="wrap">© 2026 Pallavi Kumbhar · Pune, India</footer>
+</section>
+
+</body>
+</html>
